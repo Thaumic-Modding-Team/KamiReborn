@@ -73,7 +73,7 @@ public class CommonProxy {
         if(ConfigHandlerKami.enchantments.eternal) {
             ThaumcraftApi.registerResearchLocation(new ResourceLocation(Kami.MOD_ID, "research/optional/eternal_infusion"));
         }
-        if(ConfigHandlerKami.elemental_fire._disableFireResearch) {
+        if(!ConfigHandlerKami.elemental_fire._disableFireResearch) {
             ThaumcraftApi.registerResearchLocation(new ResourceLocation(Kami.MOD_ID, "research/optional/infused_elemental_fire"));
         }
     }
