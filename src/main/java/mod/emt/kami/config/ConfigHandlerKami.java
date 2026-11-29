@@ -153,6 +153,8 @@ public class ConfigHandlerKami {
         public String[] ordoTransformations = new String[] {
                 "blockGlass;minecraft:glass;100",
                 "cobblestone;minecraft:cobblestone;100",
+                "dirt;minecraft:dirt;100",
+                "grass;minecraft:grass;100",
                 "gravel;minecraft:gravel;100",
                 "paneGlass;minecraft:glass_pane;100",
                 "sand;minecraft:sand;100",
