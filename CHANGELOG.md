@@ -1,4 +1,9 @@
 # KAMI: Reborn Changelog
+## 1.1.1
+### Fixed
+- Fixed missing keybinding translation keys (again)
+
+---
 ## 1.1.0
 ### Added
 - Added Celestial Gateway, Celestial Pearls, and Celestial Translocator, an all new teleportation system
