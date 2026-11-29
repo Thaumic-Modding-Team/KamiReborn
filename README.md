@@ -48,6 +48,7 @@ Awakened Ichor equipment is extremely powerful. Awakened tools have various "mod
 - **Ichorweave Robe of the Stratosphere:** Allows infinite flight and provides full immunity to fall damage.
 - **Ichorweave Leggings of the Burning Mantle:** Gives the ability to double jump, provides immunity to fire and lava, and prevents the wearer from being afflicted with poison or wither effects.
 - **Ichorweave Boots of the Biosphere:** Grants increased movement speed, jump height, swim speed and prevents the wearer from being afflicted with Slowness.
+- **Ichorweave Reinforced Shield of the Caster:** Has the ability to utilize foci like casting gauntlets.
 
 ## Misc
 While not ichor related, these are still very powerful (or even dangerous)!
